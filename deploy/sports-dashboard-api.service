@@ -1,0 +1,14 @@
+[Unit]
+Description=Sports Dashboard FastAPI
+After=network.target
+
+[Service]
+Type=exec
+User=ubuntu
+WorkingDirectory=/opt/sports-dashboard
+ExecStart=/opt/sports-dashboard/.venv/bin/python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

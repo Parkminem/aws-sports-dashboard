@@ -1,0 +1,11 @@
+[
+  {"name": "창원NC파크", "factor":107},
+  {"name": "대구삼성라이온즈파크", "factor":104},
+  {"name": "사직야구장", "factor":103},
+  {"name": "대전한화생명볼파크", "factor":101},
+  {"name": "수원KT위즈파크", "factor":101},
+  {"name": "광주-KIA챔피언스필드", "factor":99},
+  {"name": "인천SSG랜더스필드", "factor":98},
+  {"name": "고척스카이돔", "factor":96},
+  {"name": "잠실야구장", "factor":95}
+]
